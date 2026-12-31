@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "Dust and stars of the host galaxy and the brightness of type Ia supernovas: a test with SPHEREx"
+message: "If you use this work, please cite this repository, ZTF SN Ia DR2 (doi:10.1051/0004-6361/202450388), Pantheon+ (doi:10.3847/1538-4357/ac8e04) and the SPHEREx DR1 at IRSA."
+type: software
+authors:
+  - alias: Lizzy
+repository-code: "https://github.com/liss-zy00/supernova-host-dust"
+license: MIT
+date-released: 2026-12-31

@@ -1,0 +1,36 @@
+sample,test,n,p_permutation,chi2_gain,change_in_scatter_out_of_sample_mag
+discovery,all four,332,0.1174,6.68,0.00048
+discovery,PAH width,332,0.9395,0.0,0.00047
+discovery,PAH per mass,332,0.055,3.39,-0.00044
+discovery,colour 1.6/0.9 um,332,0.1279,2.01,-0.00027
+discovery,colour 3.3/2.2 um,332,0.2794,0.97,0.00036
+discovery,"all four, base model without mass and colour",332,0.5147,13.71,-0.00194
+discovery,control: 1.6 um luminosity,332,0.4653,0.55,0.00045
+discovery,"all four, with 1.6 um luminosity in base",332,0.0955,7.11,4e-05
+discovery,"PAH (P1, P2)",332,0.093,4.69,-0.00026
+discovery,"colours (P3, P4)",332,0.2229,2.54,0.00038
+discovery,redshift of the galaxy only,275,0.1334,5.84,0.00075
+discovery,z > 0.03,294,0.0665,7.32,0.00036
+discovery,c < 0.3,280,0.2639,5.57,0.00056
+discovery,without 91T-like,312,0.2794,4.63,0.00122
+discovery,log mass > 9.5,311,0.1169,6.97,0.00033
+discovery,"at the supernova position, z < 0.035",84,0.5442,1.47,0.0067
+"ZTF, all",all four,548,0.0565,9.5,-0.00019
+"ZTF, all",PAH width,548,0.0815,2.42,-0.0001
+"ZTF, all",PAH per mass,548,0.3128,1.11,0.0
+"ZTF, all",colour 1.6/0.9 um,548,0.1924,1.86,3e-05
+"ZTF, all",colour 3.3/2.2 um,548,0.1219,2.66,-9e-05
+"ZTF, all","all four, base model without mass and colour",548,0.1219,28.2,-0.0036
+"ZTF, all",control: 1.6 um luminosity,548,0.5202,0.29,0.0002
+"ZTF, all","all four, with 1.6 um luminosity in base",548,0.056,9.56,-0.00035
+"ZTF, all","PAH (P1, P2)",548,0.0245,7.11,-0.00061
+"ZTF, all","colours (P3, P4)",548,0.1514,3.86,6e-05
+"ZTF, all",redshift of the galaxy only,453,0.1144,9.41,-0.00032
+"ZTF, all",z > 0.03,482,0.089,9.58,-0.00021
+"ZTF, all",c < 0.3,473,0.1569,6.84,0.00023
+"ZTF, all",without 91T-like,519,0.0785,9.04,-0.00012
+"ZTF, all",log mass > 9.5,513,0.037,11.37,-0.0005
+"ZTF, all","at the supernova position, z < 0.035",131,0.2739,3.38,0.00179
+confirmation,"all four, coefficients frozen from discovery",216,,-0.23,
+confirmation,"all four, free coefficients (p from chi2)",216,0.0358,10.29,
+Pantheon+ outside ZTF,all four (p from chi2),239,0.8559,1.33,

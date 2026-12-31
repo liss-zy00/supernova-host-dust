@@ -1,0 +1,13 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!CITATION.cff
+!code/
+!code/*.py
+!data/
+!data/channels.csv
+!results/
+!results/*.csv
+!figures/
+!figures/*.png
